@@ -1,0 +1,69 @@
+.show-card {
+  display: flex;
+  flex-direction: column;
+  transition: box-shadow .2s, transform .2s;
+}
+.show-card:hover {
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
+}
+
+/* Image area */
+.show-card-img {
+  height: 200px;
+  overflow: hidden;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+}
+.show-card-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.show-card-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 3.5rem;
+  color: var(--border);
+}
+
+/* Body */
+.show-card-body {
+  padding: 1.1rem;
+  display: flex;
+  flex-direction: column;
+  gap: .4rem;
+  flex: 1;
+}
+.show-card-title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text);
+  line-height: 1.3;
+}
+.show-card-artist,
+.show-card-date {
+  font-size: .82rem;
+  color: var(--muted);
+}
+
+/* Footer */
+.show-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: auto;
+  padding: .85rem 1.1rem 1.1rem;
+  border-top: 1px solid var(--border);
+}
+.show-card-price {
+  font-size: .9rem;
+  font-weight: 700;
+  color: var(--primary);
+  white-space: nowrap;
+  flex-shrink: 0;
+}

@@ -1,0 +1,21 @@
+# Maven
+target/
+*.class
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.DS_Store
+
+# Spring Boot
+*.log
+# uploads/ — inclus dans git pour les images du jeu de données
+
+# Notes locales
+TODO.txt
+
+# Environment / secrets
+.env
+application-local.properties
+frontend/node_modules/
